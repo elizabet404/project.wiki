@@ -10,5 +10,5 @@
 - [Stakeholders](Stakeholders) — реестр заинтересованных сторон
 
 ## Ссылки
-- Репозиторий: https://github.com/<elizabet404>/project
+- Репозиторий: https://github.com/elizabet404/project
 - Wiki: https://github.com/<elizabet404>/project/wiki
