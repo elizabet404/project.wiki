@@ -11,4 +11,4 @@
 
 ## Ссылки
 - Репозиторий: https://github.com/elizabet404/project
-- Wiki: https://github.com/<elizabet404>/project/wiki
+- Wiki: https://github.com/elizabet404/project/wiki
